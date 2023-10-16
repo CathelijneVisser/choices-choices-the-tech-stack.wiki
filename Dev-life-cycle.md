@@ -13,4 +13,5 @@ Ik heb angular gekozen als framework en sanity als CMS om mee te onderzoeken dez
 ## Bronnen
 
 https://angular.io/quick-start
+
 https://www.sanity.io/exchange/framework=angular
