@@ -17,6 +17,8 @@ Daarna moest ik ervoor zorgen dat angular geen nieuw project maakte maar in de c
 ng new current-directory --directory=./
 ```
 
+
+
 ## Integreren
 
 
@@ -34,3 +36,8 @@ https://www.c-sharpcorner.com/article/how-to-fix-ps1-can-not-be-loaded-because-r
 https://stackoverflow.com/questions/41190144/angular-cli-for-existing-github-project
 
 https://www.youtube.com/watch?v=TC1oVXlVE3M&ab_channel=Simplilearn
+
+https://angular.io/tutorial
+
+https://angular.io/cli
+
