@@ -17,3 +17,5 @@ Ik heb een project board opgezet met een todo list zodat ik overzicht heb in wel
 https://angular.io/quick-start
 
 https://www.sanity.io/exchange/framework=angular
+
+https://www.c-sharpcorner.com/article/how-to-fix-ps1-can-not-be-loaded-because-running-scripts-is-disabled-on-this-sys/#:~:text=This%20error%20occurs%20when%20your,the%20PowerShell%20with%20administrative%20rights.
