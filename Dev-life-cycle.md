@@ -27,6 +27,8 @@ ng new current-directory --directory=./
 
 ## Bronnen
 
+### Angular 
+
 https://angular.io/quick-start
 
 https://www.sanity.io/exchange/framework=angular
@@ -41,3 +43,9 @@ https://angular.io/tutorial
 
 https://angular.io/cli
 
+
+### Sanity
+
+https://www.sanity.io/answers/how-to-fetch-data-from-an-external-api-for-a-custom-component-in-sanity-io-
+
+https://www.sanity.io/docs/create-a-schema-and-configure-sanity-studio
