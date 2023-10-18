@@ -5,6 +5,7 @@ Ik heb een project board opgezet met een todo list zodat ik overzicht heb in wel
 https://github.com/users/CathelijneVisser/projects/4
 
 ## Bouwen
+### Angular instaleren
 ![image](https://github.com/CathelijneVisser/choices-choices-the-tech-stack/assets/112855711/cf868113-6a7b-4b5a-8d9c-ad1f72321096)
 
 Ik ben begonnen met angular instaleren, ik had eerst een error dat mijn laptop geen script kon runnen dit heb ik opgelost door 
@@ -20,7 +21,12 @@ Daarna moest ik ervoor zorgen dat angular geen nieuw project maakte maar in de c
 ng new current-directory --directory=./
 ```
 
+### Sanity instaleren en koppelen
 
+
+```js
+npm create sanity@latest -- --template clean --create-project "Sanity Project" --dataset production
+```
 
 ## Integreren
 
