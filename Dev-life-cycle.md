@@ -51,3 +51,5 @@ https://angular.io/cli
 https://www.sanity.io/answers/how-to-fetch-data-from-an-external-api-for-a-custom-component-in-sanity-io-
 
 https://www.sanity.io/docs/create-a-schema-and-configure-sanity-studio
+
+https://www.sanity.io/guides/guide-importing-data-from-external-sources
