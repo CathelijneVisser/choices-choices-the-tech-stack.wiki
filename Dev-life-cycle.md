@@ -2,6 +2,7 @@
 Ik heb angular gekozen als framework en sanity als CMS om mee te onderzoeken deze sprint. Ik heb in overleg met het groepje ervoor gezorgd dat iedereen in het groepje andere keuzes gemaakt heeft.
 
 Ik heb een project board opgezet met een todo list zodat ik overzicht heb in welke taken ik allemaal moet doen en wat al gedaan is.
+https://github.com/users/CathelijneVisser/projects/4
 
 ## Bouwen
 ![image](https://github.com/CathelijneVisser/choices-choices-the-tech-stack/assets/112855711/cf868113-6a7b-4b5a-8d9c-ad1f72321096)
