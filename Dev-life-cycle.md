@@ -4,6 +4,8 @@ Ik heb angular gekozen als framework en sanity als CMS om mee te onderzoeken dez
 Ik heb een project board opgezet met een todo list zodat ik overzicht heb in welke taken ik allemaal moet doen en wat al gedaan is.
 
 ## Bouwen
+![image](https://github.com/CathelijneVisser/choices-choices-the-tech-stack/assets/112855711/cf868113-6a7b-4b5a-8d9c-ad1f72321096)
+
 Ik ben begonnen met angular instaleren, ik had eerst een error dat mijn laptop geen script kon runnen dit heb ik opgelost door 
 ```js
 set-ExecutionPolicy RemoteSigned -Scope CurrentUser
