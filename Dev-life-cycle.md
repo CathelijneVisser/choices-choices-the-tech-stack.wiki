@@ -68,3 +68,5 @@ https://www.sanity.io/docs/create-a-schema-and-configure-sanity-studio
 https://www.sanity.io/guides/guide-importing-data-from-external-sources
 
 https://www.npmjs.com/package/node-fetch#installation
+
+https://www.sanity.io/docs/schema-field-types
