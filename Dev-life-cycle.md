@@ -28,6 +28,12 @@ ng new current-directory --directory=./
 npm create sanity@latest -- --template clean --create-project "Sanity Project" --dataset production
 ```
 
+Om de API te koppelen moet ik node fetch instaleren.
+
+```js
+npm install node-fetch
+```
+
 ## Integreren
 
 
@@ -60,3 +66,5 @@ https://www.sanity.io/answers/how-to-fetch-data-from-an-external-api-for-a-custo
 https://www.sanity.io/docs/create-a-schema-and-configure-sanity-studio
 
 https://www.sanity.io/guides/guide-importing-data-from-external-sources
+
+https://www.npmjs.com/package/node-fetch#installation
