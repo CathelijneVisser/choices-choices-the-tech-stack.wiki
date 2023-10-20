@@ -50,6 +50,8 @@ npm install node-fetch
 
 ### Angular 
 
+Luuk Brauckmann
+
 https://angular.io/quick-start
 
 https://www.sanity.io/exchange/framework=angular
