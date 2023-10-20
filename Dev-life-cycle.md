@@ -18,7 +18,13 @@ in mijn terminal in te voeren.
 Daarna moest ik ervoor zorgen dat angular geen nieuw project maakte maar in de current github repository ging dit heb ik gedaan met.
 
 ```js
-ng new current-directory --directory=./
+ng new ocean-cleanup --minimal true --skip-tests true
+```
+Daarna heb ik de files uit de folders gehaalt en die verwijdert.
+
+Met dit command kan ik nieuwe componenten maken.
+```js
+ng g c {naam component}
 ```
 
 ### Sanity instaleren en koppelen
