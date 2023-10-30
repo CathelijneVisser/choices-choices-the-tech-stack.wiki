@@ -77,6 +77,8 @@ https://www.sanity.io/guides/guide-importing-data-from-external-sources
 
 https://www.npmjs.com/package/node-fetch#installation
 
+https://www.sanity.io/docs/connect-your-content#c9024b135361
+
 https://www.sanity.io/docs/schema-field-types
 
 https://www.sanity.io/docs/string-type
