@@ -2,7 +2,7 @@
 
 De gebruikers van de site zijn mensen die meer informatie willen hebben over hoeveel plastic de Ocean cleanup uit de ocean gehaald hebben. Deze mensen 
 
-De site heeft wel animaties maar die zijn niet super groot. Je hebt geen continue verbinding nodig en geen super sterke verbinding.
+De site heeft wel animaties maar die zijn niet super groot. Je hebt geen continue verbinding nodig en geen super sterke verbinding. Ook kan je lazy loading op je routing zetten waardoor pagina's pas worden ingeladen wanneer ze worden aangesproken.
 
 ## Dev Experience
 
